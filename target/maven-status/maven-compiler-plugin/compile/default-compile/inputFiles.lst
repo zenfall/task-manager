@@ -1,0 +1,16 @@
+/Users/macbookpro/Documents/Mes trucs/ProjetPourGitHub/task-manager/src/main/java/com/example/taskmanager/security/JwtFilter.java
+/Users/macbookpro/Documents/Mes trucs/ProjetPourGitHub/task-manager/src/main/java/com/example/taskmanager/controller/TaskController.java
+/Users/macbookpro/Documents/Mes trucs/ProjetPourGitHub/task-manager/src/main/java/com/example/taskmanager/dto/DashboardStatsDTO.java
+/Users/macbookpro/Documents/Mes trucs/ProjetPourGitHub/task-manager/src/main/java/com/example/taskmanager/service/TaskService.java
+/Users/macbookpro/Documents/Mes trucs/ProjetPourGitHub/task-manager/src/main/java/com/example/taskmanager/model/User.java
+/Users/macbookpro/Documents/Mes trucs/ProjetPourGitHub/task-manager/src/main/java/com/example/taskmanager/dto/TaskRequest.java
+/Users/macbookpro/Documents/Mes trucs/ProjetPourGitHub/task-manager/src/main/java/com/example/taskmanager/config/SecurityConfig.java
+/Users/macbookpro/Documents/Mes trucs/ProjetPourGitHub/task-manager/src/main/java/com/example/taskmanager/repository/UserRepository.java
+/Users/macbookpro/Documents/Mes trucs/ProjetPourGitHub/task-manager/src/main/java/com/example/taskmanager/model/Task.java
+/Users/macbookpro/Documents/Mes trucs/ProjetPourGitHub/task-manager/src/main/java/com/example/taskmanager/service/CustomUserDetailsService.java
+/Users/macbookpro/Documents/Mes trucs/ProjetPourGitHub/task-manager/src/main/java/com/example/taskmanager/controller/AuthController.java
+/Users/macbookpro/Documents/Mes trucs/ProjetPourGitHub/task-manager/src/main/java/com/example/taskmanager/repository/TaskRepository.java
+/Users/macbookpro/Documents/Mes trucs/ProjetPourGitHub/task-manager/src/main/java/com/example/taskmanager/TaskManagerApplication.java
+/Users/macbookpro/Documents/Mes trucs/ProjetPourGitHub/task-manager/src/main/java/com/example/taskmanager/model/TaskStatus.java
+/Users/macbookpro/Documents/Mes trucs/ProjetPourGitHub/task-manager/src/main/java/com/example/taskmanager/security/JwtUtil.java
+/Users/macbookpro/Documents/Mes trucs/ProjetPourGitHub/task-manager/src/main/java/com/example/taskmanager/model/TaskPriority.java
